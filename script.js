@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
             fileUrl: "WeekOfNov29.wav"
         },
         {
-            title: "Episode 36: Jump to bottom",
+            title: "Episode 36: Replacing Software Seats With AI Swarms",
             date: "Nov 16, 2026",
             fileUrl: "WeekOfNov16.wav"
         },
