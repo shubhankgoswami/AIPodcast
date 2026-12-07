@@ -3,6 +3,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // To add a new episode, just add a new object to the top of this array!
     const episodes = [
         {
+            title: "Episode 38: The Enterprise Shift to Open Weight AI",
+            date: "Dec 6, 2026",
+            fileUrl: "WeekOfDec6.wav"
+        },
+        {
             title: "Episode 37: White House Reinstates Nvidia Amid Token Surge",
             date: "Nov 29, 2026",
             fileUrl: "WeekOfNov29.wav"
